@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#0a0528">
+    <title>FutCam 1.0</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/main_custom.css">
+
+
+</head>
+<body>
+    <div class="container">
+        <header class="main-header">
+            <img src="media/FutCam.png" alt="FutCam Logo" />
+            <h1 class="site-title">FutCam</h1>
+        </header>
+
+        <div class="top-menu">
+            <div class="menu-icon active" title="Videos"><i class="fa-solid fa-video"></i></div>
+            <div class="menu-icon" title="3D" onclick="window.location.href='pages/ModeloAR.html'"><i class="fa-solid fa-cube"></i></div>
+            <div class="menu-icon" title="Estadísticas" onclick="window.location.href='pages/Estadisticas.html'"><i class="fa-solid fa-chart-bar"></i></div>
+            <div class="menu-icon" title="Objetivos" onclick="window.location.href='pages/Tareas.html'"><i class="fa-solid fa-bullseye"></i></div>
+            <div class="menu-icon" title="Manual" onclick="window.location.href='pages/Manual.html'"><i class="fa-solid fa-book-open"></i></div>
+        </div>
+
+        <div class="content-list">
+
+            <!-- ══════════════════════════════════════════
+                 TARJETA 1 — MÉXICO 🇲🇽
+            ══════════════════════════════════════════ -->
+            <div class="card">
+                <div class="country-label">
+                    <img class="country-flag" src="media/Flag_of_Mexico.png" alt="México">
+                    <span class="country-name">México</span>
+                    <span class="country-group">Grupo A</span>
+                </div>
+                <div class="card-filters">
+                    <button class="filter-btn original active" onclick="applyFilter('video1','original',this)">ORIGINAL</button>
+                    <button class="filter-btn blur"      onclick="applyFilter('video1','blur',this)">BLUR</button>
+                    <button class="filter-btn pixelated" onclick="applyFilter('video1','pixelated',this)">SAT</button>
+                    <button class="filter-btn thermal"   onclick="applyFilter('video1','thermal',this)">TERM</button>
+                    <button class="filter-btn cold"      onclick="applyFilter('video1','cold',this)">FRÍO</button>
+                    <label class="filter-btn upload" title="Subir video">
+                        <i class="fa-solid fa-upload"></i>
+                        <input type="file" accept="video/*" onchange="uploadVideo('video1',this)">
+                    </label>
+                </div>
+                <div class="card-media">
+                    <div class="video-wrapper">
+                        <video id="video1" loop muted playsinline>
+                            <source src="media/videos/LuisChavezGol.mp4" type="video/mp4">
+                        </video>
+                        <div class="play-button" onclick="togglePlay('video1',this)"></div>
+                    </div>
+                </div>
+                <!-- FOTOS -->
+                <div class="card-photos">
+                    <div class="photos-header" onclick="togglePhotos(this)">
+                        <div class="photos-header-left">
+                            <i class="fa-solid fa-images"></i>
+                            <span class="photos-label">Fotos del equipo</span>
+                        </div>
+                        <i class="fa-solid fa-chevron-down photos-toggle-icon"></i>
+                    </div>
+                    <div class="photos-grid-wrapper">
+                        <div class="photos-grid">
+                            <div class="photo-item" onclick="openLightbox(this)">
+                                <img src="media/mexicofc.jpg" alt="México FC">
+                            </div>
+                            <div class="photo-item" onclick="openLightbox(this)">
+                                <img src="media/Flag_of_Mexico.png" alt="México FC 2">
+                            </div>
+                            <div class="photo-item" onclick="openLightbox(this)">
+                                <img src="media/MexicoLogo.jpg" alt="México FC 3">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ══════════════════════════════════════════
+                 TARJETA 2 — COREA DEL SUR 🇰🇷
+            ══════════════════════════════════════════ -->
+            <div class="card">
+                <div class="country-label">
+                    <img class="country-flag" src="media/Flag_of_South_Korea.png" alt="Corea del Sur">
+                    <span class="country-name">Corea del Sur</span>
+                    <span class="country-group">Grupo A</span>
+                </div>
+                <div class="card-filters">
+                    <button class="filter-btn original active" onclick="applyFilter('video2','original',this)">ORIGINAL</button>
+                    <button class="filter-btn blur"      onclick="applyFilter('video2','blur',this)">BLUR</button>
+                    <button class="filter-btn pixelated" onclick="applyFilter('video2','pixelated',this)">SAT</button>
+                    <button class="filter-btn thermal"   onclick="applyFilter('video2','thermal',this)">TERM</button>
+                    <button class="filter-btn cold"      onclick="applyFilter('video2','cold',this)">FRÍO</button>
+                    <label class="filter-btn upload" title="Subir video">
+                        <i class="fa-solid fa-upload"></i>
+                        <input type="file" accept="video/*" onchange="uploadVideo('video2',this)">
+                    </label>
+                </div>
+                <div class="card-media">
+                    <div class="video-wrapper">
+                        <video id="video2" loop muted playsinline>
+                            <source src="media/videos/KoreaVid.mp4" type="video/mp4">
+                        </video>
+                        <div class="play-button" onclick="togglePlay('video2',this)"></div>
+                    </div>
+                </div>
+                <!-- FOTOS -->
+                <div class="card-photos">
+                    <div class="photos-header" onclick="togglePhotos(this)">
+                        <div class="photos-header-left">
+                            <i class="fa-solid fa-images"></i>
+                            <span class="photos-label">Fotos del equipo</span>
+                        </div>
+                        <i class="fa-solid fa-chevron-down photos-toggle-icon"></i>
+                    </div>
+                    <div class="photos-grid-wrapper">
+                        <div class="photos-grid">
+                            <div class="photo-item" onclick="openLightbox(this)">
+                                <img src="media/coreafc.jpg" alt="Corea del Sur FC">
+                            </div>
+                            <div class="photo-item" onclick="openLightbox(this)">
+                                <img src="media/Flag_of_South_Korea.png" alt="Corea del Sur FC 2">
+                            </div>
+                            <div class="photo-item" onclick="openLightbox(this)">
+                                <img src="media/CoreaLogo.png" alt="Corea del Sur FC 3">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ══════════════════════════════════════════
+                 TARJETA 3 — SUDÁFRICA 🇿🇦
+            ══════════════════════════════════════════ -->
+            <div class="card">
+                <div class="country-label">
+                    <img class="country-flag" src="media/Flag_of_South_Africa.png" alt="Sudáfrica">
+                    <span class="country-name">Sudáfrica</span>
+                    <span class="country-group">Grupo A</span>
+                </div>
+                <div class="card-filters">
+                    <button class="filter-btn original active" onclick="applyFilter('video3','original',this)">ORIGINAL</button>
+                    <button class="filter-btn blur"      onclick="applyFilter('video3','blur',this)">BLUR</button>
+                    <button class="filter-btn pixelated" onclick="applyFilter('video3','pixelated',this)">SAT</button>
+                    <button class="filter-btn thermal"   onclick="applyFilter('video3','thermal',this)">TERM</button>
+                    <button class="filter-btn cold"      onclick="applyFilter('video3','cold',this)">FRÍO</button>
+                    <label class="filter-btn upload" title="Subir video">
+                        <i class="fa-solid fa-upload"></i>
+                        <input type="file" accept="video/*" onchange="uploadVideo('video3',this)">
+                    </label>
+                </div>
+                <div class="card-media">
+                    <div class="video-wrapper">
+                        <video id="video3" loop muted playsinline>
+                            <source src="media/videos/AfricaVid.mp4" type="video/mp4">
+                        </video>
+                        <div class="play-button" onclick="togglePlay('video3',this)"></div>
+                    </div>
+                </div>
+                <!-- FOTOS -->
+                <div class="card-photos">
+                    <div class="photos-header" onclick="togglePhotos(this)">
+                        <div class="photos-header-left">
+                            <i class="fa-solid fa-images"></i>
+                            <span class="photos-label">Fotos del equipo</span>
+                        </div>
+                        <i class="fa-solid fa-chevron-down photos-toggle-icon"></i>
+                    </div>
+                    <div class="photos-grid-wrapper">
+                        <div class="photos-grid">
+                            <div class="photo-item" onclick="openLightbox(this)">
+                                <img src="media/sudafricafc.jpg" alt="Sudáfrica FC">
+                            </div>
+                            <div class="photo-item" onclick="openLightbox(this)">
+                                <img src="media/Flag_of_South_Africa.png" alt="Sudáfrica FC 2">
+                            </div>
+                            <div class="photo-item" onclick="openLightbox(this)">
+                                <img src="media/South_AfricaLogo.png" alt="Sudáfrica FC 3">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ══════════════════════════════════════════
+                 TARJETA 4 — EUROPA D (POLONIA 🇵🇱)
+            ══════════════════════════════════════════ -->
+            <div class="card">
+                <div class="country-label">
+                    <img class="country-flag" src="media/Flag_of_Poland.png" alt="Polonia">
+                    <span class="country-name">Polonia</span>
+                    <span class="country-group">Europa D</span>
+                </div>
+                <div class="card-filters">
+                    <button class="filter-btn original active" onclick="applyFilter('video4','original',this)">ORIGINAL</button>
+                    <button class="filter-btn blur"      onclick="applyFilter('video4','blur',this)">BLUR</button>
+                    <button class="filter-btn pixelated" onclick="applyFilter('video4','pixelated',this)">SAT</button>
+                    <button class="filter-btn thermal"   onclick="applyFilter('video4','thermal',this)">TERM</button>
+                    <button class="filter-btn cold"      onclick="applyFilter('video4','cold',this)">FRÍO</button>
+                    <label class="filter-btn upload" title="Subir video">
+                        <i class="fa-solid fa-upload"></i>
+                        <input type="file" accept="video/*" onchange="uploadVideo('video4',this)">
+                    </label>
+                </div>
+                <div class="card-media">
+                    <div class="video-wrapper">
+                        <video id="video4" loop muted playsinline>
+                            <source src="media/videos/PoloniaVid.mp4" type="video/mp4">
+                        </video>
+                        <div class="play-button" onclick="togglePlay('video4',this)"></div>
+                    </div>
+                </div>
+                <!-- FOTOS -->
+                <div class="card-photos">
+                    <div class="photos-header" onclick="togglePhotos(this)">
+                        <div class="photos-header-left">
+                            <i class="fa-solid fa-images"></i>
+                            <span class="photos-label">Fotos del equipo</span>
+                        </div>
+                        <i class="fa-solid fa-chevron-down photos-toggle-icon"></i>
+                    </div>
+                    <div class="photos-grid-wrapper">
+                        <div class="photos-grid">
+                            <div class="photo-item" onclick="openLightbox(this)">
+                                <img src="media/poloniafc.jpg" alt="Polonia FC">
+                            </div>
+                            <div class="photo-item" onclick="openLightbox(this)">
+                                <img src="media/Flag_of_Poland.png" alt="Polonia FC 2">
+                            </div>
+                            <div class="photo-item" onclick="openLightbox(this)">
+                                <img src="media/PoloniaLogo.jpg" alt="Polonia FC 3">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ══════════════════════════════════════════
+                 TARJETA 5 — UCRANIA 🇺🇦
+            ══════════════════════════════════════════ -->
+            <div class="card">
+                <div class="country-label">
+                    <img class="country-flag" src="media/Flag_of_Ukraine.png" alt="Ucrania">
+                    <span class="country-name">Ucrania</span>
+                    <span class="country-group">Grupo A</span>
+                </div>
+                <div class="card-filters">
+                    <button class="filter-btn original active" onclick="applyFilter('video5','original',this)">ORIGINAL</button>
+                    <button class="filter-btn blur"      onclick="applyFilter('video5','blur',this)">BLUR</button>
+                    <button class="filter-btn pixelated" onclick="applyFilter('video5','pixelated',this)">SAT</button>
+                    <button class="filter-btn thermal"   onclick="applyFilter('video5','thermal',this)">TERM</button>
+                    <button class="filter-btn cold"      onclick="applyFilter('video5','cold',this)">FRÍO</button>
+                    <label class="filter-btn upload" title="Subir video">
+                        <i class="fa-solid fa-upload"></i>
+                        <input type="file" accept="video/*" onchange="uploadVideo('video5',this)">
+                    </label>
+                </div>
+                <div class="card-media">
+                    <div class="video-wrapper">
+                        <video id="video5" loop muted playsinline>
+                            <source src="media/videos/UcraniaVid.mp4" type="video/mp4">
+                        </video>
+                        <div class="play-button" onclick="togglePlay('video5',this)"></div>
+                    </div>
+                </div>
+                <!-- FOTOS -->
+                <div class="card-photos">
+                    <div class="photos-header" onclick="togglePhotos(this)">
+                        <div class="photos-header-left">
+                            <i class="fa-solid fa-images"></i>
+                            <span class="photos-label">Fotos del equipo</span>
+                        </div>
+                        <i class="fa-solid fa-chevron-down photos-toggle-icon"></i>
+                    </div>
+                    <div class="photos-grid-wrapper">
+                        <div class="photos-grid">
+                            <div class="photo-item" onclick="openLightbox(this)">
+                                <img src="media/ucraniafc.jpg" alt="Ucrania FC">
+                            </div>
+                            <div class="photo-item" onclick="openLightbox(this)">
+                                <img src="media/Flag_of_Ukraine.png" alt="Ucrania FC 2">
+                            </div>
+                            <div class="photo-item" onclick="openLightbox(this)">
+                                <img src="media/UcraniaLogo.png" alt="Ucrania FC 3">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ══════════════════════════════════════════
+                 TARJETA 6 — TÚNEZ 🇹🇳
+            ══════════════════════════════════════════ -->
+            <div class="card">
+                <div class="country-label">
+                    <img class="country-flag" src="media/Flag_of_Tunisia.png" alt="Túnez">
+                    <span class="country-name">Túnez</span>
+                    <span class="country-group">Grupo A</span>
+                </div>
+                <div class="card-filters">
+                    <button class="filter-btn original active" onclick="applyFilter('video6','original',this)">ORIGINAL</button>
+                    <button class="filter-btn blur"      onclick="applyFilter('video6','blur',this)">BLUR</button>
+                    <button class="filter-btn pixelated" onclick="applyFilter('video6','pixelated',this)">SAT</button>
+                    <button class="filter-btn thermal"   onclick="applyFilter('video6','thermal',this)">TERM</button>
+                    <button class="filter-btn cold"      onclick="applyFilter('video6','cold',this)">FRÍO</button>
+                    <label class="filter-btn upload" title="Subir video">
+                        <i class="fa-solid fa-upload"></i>
+                        <input type="file" accept="video/*" onchange="uploadVideo('video6',this)">
+                    </label>
+                </div>
+                <div class="card-media">
+                    <div class="video-wrapper">
+                        <video id="video6" loop muted playsinline>
+                            <source src="media/videos/TunisiaVid.mp4" type="video/mp4">
+                        </video>
+                        <div class="play-button" onclick="togglePlay('video6',this)"></div>
+                    </div>
+                </div>
+                <!-- FOTOS -->
+                <div class="card-photos">
+                    <div class="photos-header" onclick="togglePhotos(this)">
+                        <div class="photos-header-left">
+                            <i class="fa-solid fa-images"></i>
+                            <span class="photos-label">Fotos del equipo</span>
+                        </div>
+                        <i class="fa-solid fa-chevron-down photos-toggle-icon"></i>
+                    </div>
+                    <div class="photos-grid-wrapper">
+                        <div class="photos-grid">
+                            <div class="photo-item" onclick="openLightbox(this)">
+                                <img src="media/tunezfc.jpg" alt="Túnez FC">
+                            </div>
+                            <div class="photo-item" onclick="openLightbox(this)">
+                                <img src="media/Flag_of_Tunisia.png" alt="Túnez FC 2">
+                            </div>
+                            <div class="photo-item" onclick="openLightbox(this)">
+                                <img src="media/TunisiaLogo.png" alt="Túnez FC 3">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ══════════════════════════════════════════
+                 TARJETA 7 — UZBEKISTÁN 🇺🇿
+            ══════════════════════════════════════════ -->
+            <div class="card">
+                <div class="country-label">
+                    <img class="country-flag" src="media/Flag_of_Uzbekistan.png" alt="Uzbekistán">
+                    <span class="country-name">Uzbekistán</span>
+                    <span class="country-group">Grupo A</span>
+                </div>
+                <div class="card-filters">
+                    <button class="filter-btn original active" onclick="applyFilter('video7','original',this)">ORIGINAL</button>
+                    <button class="filter-btn blur"      onclick="applyFilter('video7','blur',this)">BLUR</button>
+                    <button class="filter-btn pixelated" onclick="applyFilter('video7','pixelated',this)">SAT</button>
+                    <button class="filter-btn thermal"   onclick="applyFilter('video7','thermal',this)">TERM</button>
+                    <button class="filter-btn cold"      onclick="applyFilter('video7','cold',this)">FRÍO</button>
+                    <label class="filter-btn upload" title="Subir video">
+                        <i class="fa-solid fa-upload"></i>
+                        <input type="file" accept="video/*" onchange="uploadVideo('video7',this)">
+                    </label>
+                </div>
+                <div class="card-media">
+                    <div class="video-wrapper">
+                        <video id="video7" loop muted playsinline>
+                            <source src="media/videos/UzbekistanVid.mp4" type="video/mp4">
+                        </video>
+                        <div class="play-button" onclick="togglePlay('video7',this)"></div>
+                    </div>
+                </div>
+                <!-- FOTOS -->
+                <div class="card-photos">
+                    <div class="photos-header" onclick="togglePhotos(this)">
+                        <div class="photos-header-left">
+                            <i class="fa-solid fa-images"></i>
+                            <span class="photos-label">Fotos del equipo</span>
+                        </div>
+                        <i class="fa-solid fa-chevron-down photos-toggle-icon"></i>
+                    </div>
+                    <div class="photos-grid-wrapper">
+                        <div class="photos-grid">
+                            <div class="photo-item" onclick="openLightbox(this)">
+                                <img src="media/uzbekistanfc.jpg" alt="Uzbekistán FC">
+                            </div>
+                            <div class="photo-item" onclick="openLightbox(this)">
+                                <img src="media/Flag_of_Uzbekistan.png" alt="Uzbekistán FC 2">
+                            </div>
+                            <div class="photo-item" onclick="openLightbox(this)">
+                                <img src="media/UzbekistanLogo.png" alt="Uzbekistán FC 3">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ══════════════════════════════════════════
+                 TARJETA 8 — COLOMBIA 🇨🇴
+            ══════════════════════════════════════════ -->
+            <div class="card">
+                <div class="country-label">
+                    <img class="country-flag" src="media/Flag_of_Colombia.png" alt="Colombia">
+                    <span class="country-name">Colombia</span>
+                    <span class="country-group">Grupo A</span>
+                </div>
+                <div class="card-filters">
+                    <button class="filter-btn original active" onclick="applyFilter('video8','original',this)">ORIGINAL</button>
+                    <button class="filter-btn blur"      onclick="applyFilter('video8','blur',this)">BLUR</button>
+                    <button class="filter-btn pixelated" onclick="applyFilter('video8','pixelated',this)">SAT</button>
+                    <button class="filter-btn thermal"   onclick="applyFilter('video8','thermal',this)">TERM</button>
+                    <button class="filter-btn cold"      onclick="applyFilter('video8','cold',this)">FRÍO</button>
+                    <label class="filter-btn upload" title="Subir video">
+                        <i class="fa-solid fa-upload"></i>
+                        <input type="file" accept="video/*" onchange="uploadVideo('video8',this)">
+                    </label>
+                </div>
+                <div class="card-media">
+                    <div class="video-wrapper">
+                        <video id="video8" loop muted playsinline>
+                            <source src="media/videos/ColombiaVid.mp4" type="video/mp4">
+                        </video>
+                        <div class="play-button" onclick="togglePlay('video8',this)"></div>
+                    </div>
+                </div>
+                <!-- FOTOS -->
+                <div class="card-photos">
+                    <div class="photos-header" onclick="togglePhotos(this)">
+                        <div class="photos-header-left">
+                            <i class="fa-solid fa-images"></i>
+                            <span class="photos-label">Fotos del equipo</span>
+                        </div>
+                        <i class="fa-solid fa-chevron-down photos-toggle-icon"></i>
+                    </div>
+                    <div class="photos-grid-wrapper">
+                        <div class="photos-grid">
+                            <div class="photo-item" onclick="openLightbox(this)">
+                                <img src="media/colombiafc.png" alt="Colombia FC">
+                            </div>
+                            <div class="photo-item" onclick="openLightbox(this)">
+                                <img src="media/Flag_of_Colombia.png" alt="Colombia FC 2">
+                            </div>
+                            <div class="photo-item" onclick="openLightbox(this)">
+                                <img src="media/Escudo_de_la_Federación_Colombiana_de_Fútbol.png" alt="Colombia FC 3">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ══════════════════════════════════════════
+                 TARJETA 9 — JAPÓN 🇯🇵
+            ══════════════════════════════════════════ -->
+            <div class="card">
+                <div class="country-label">
+                    <img class="country-flag" src="media/Flag_of_Japan.png" alt="Japón">
+                    <span class="country-name">Japón</span>
+                    <span class="country-group">Grupo A</span>
+                </div>
+                <div class="card-filters">
+                    <button class="filter-btn original active" onclick="applyFilter('video9','original',this)">ORIGINAL</button>
+                    <button class="filter-btn blur"      onclick="applyFilter('video9','blur',this)">BLUR</button>
+                    <button class="filter-btn pixelated" onclick="applyFilter('video9','pixelated',this)">SAT</button>
+                    <button class="filter-btn thermal"   onclick="applyFilter('video9','thermal',this)">TERM</button>
+                    <button class="filter-btn cold"      onclick="applyFilter('video9','cold',this)">FRÍO</button>
+                    <label class="filter-btn upload" title="Subir video">
+                        <i class="fa-solid fa-upload"></i>
+                        <input type="file" accept="video/*" onchange="uploadVideo('video9',this)">
+                    </label>
+                </div>
+                <div class="card-media">
+                    <div class="video-wrapper">
+                        <video id="video9" loop muted playsinline>
+                            <source src="media/videos/JapanVid.mp4" type="video/mp4">
+                        </video>
+                        <div class="play-button" onclick="togglePlay('video9',this)"></div>
+                    </div>
+                </div>
+                <!-- FOTOS -->
+                <div class="card-photos">
+                    <div class="photos-header" onclick="togglePhotos(this)">
+                        <div class="photos-header-left">
+                            <i class="fa-solid fa-images"></i>
+                            <span class="photos-label">Fotos del equipo</span>
+                        </div>
+                        <i class="fa-solid fa-chevron-down photos-toggle-icon"></i>
+                    </div>
+                    <div class="photos-grid-wrapper">
+                        <div class="photos-grid">
+                            <div class="photo-item" onclick="openLightbox(this)">
+                                <img src="media/japonfc.jpg" alt="Japón FC">
+                            </div>
+                            <div class="photo-item" onclick="openLightbox(this)">
+                                <img src="media/Flag_of_Japan.png" alt="Japón FC 2">
+                            </div>
+                            <div class="photo-item" onclick="openLightbox(this)">
+                                <img src="media/JaponLogo.png" alt="Japón FC 3">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ══════════════════════════════════════════
+                 TARJETA 10 — CABO VERDE 🇨🇻
+            ══════════════════════════════════════════ -->
+            <div class="card">
+                <div class="country-label">
+                    <img class="country-flag" src="media/Flag_of_Cape_Verde.png" alt="Cabo Verde">
+                    <span class="country-name">Cabo Verde</span>
+                    <span class="country-group">Grupo A</span>
+                </div>
+                <div class="card-filters">
+                    <button class="filter-btn original active" onclick="applyFilter('video10','original',this)">ORIGINAL</button>
+                    <button class="filter-btn blur"      onclick="applyFilter('video10','blur',this)">BLUR</button>
+                    <button class="filter-btn pixelated" onclick="applyFilter('video10','pixelated',this)">SAT</button>
+                    <button class="filter-btn thermal"   onclick="applyFilter('video10','thermal',this)">TERM</button>
+                    <button class="filter-btn cold"      onclick="applyFilter('video10','cold',this)">FRÍO</button>
+                    <label class="filter-btn upload" title="Subir video">
+                        <i class="fa-solid fa-upload"></i>
+                        <input type="file" accept="video/*" onchange="uploadVideo('video10',this)">
+                    </label>
+                </div>
+                <div class="card-media">
+                    <div class="video-wrapper">
+                        <video id="video10" loop muted playsinline>
+                            <source src="media/videos/CaboVerdeVid.mp4" type="video/mp4">
+                        </video>
+                        <div class="play-button" onclick="togglePlay('video10',this)"></div>
+                    </div>
+                </div>
+                <!-- FOTOS -->
+                <div class="card-photos">
+                    <div class="photos-header" onclick="togglePhotos(this)">
+                        <div class="photos-header-left">
+                            <i class="fa-solid fa-images"></i>
+                            <span class="photos-label">Fotos del equipo</span>
+                        </div>
+                        <i class="fa-solid fa-chevron-down photos-toggle-icon"></i>
+                    </div>
+                    <div class="photos-grid-wrapper">
+                        <div class="photos-grid">
+                            <div class="photo-item" onclick="openLightbox(this)">
+                                <img src="media/caboverdefc.jpg" alt="Cabo Verde FC">
+                            </div>
+                            <div class="photo-item" onclick="openLightbox(this)">
+                                <img src="media/Flag_of_Cape_Verde.png" alt="Cabo Verde FC 2">
+                            </div>
+                            <div class="photo-item" onclick="openLightbox(this)">
+                                <img src="media/CaboVerdeLogo.png" alt="Cabo Verde FC 3">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ══════════════════════════════════════════
+                 TARJETA 11 — ARABIA SAUDITA 🇸🇦
+            ══════════════════════════════════════════ -->
+            <div class="card">
+                <div class="country-label">
+                    <img class="country-flag" src="media/Flag_of_Saudi_Arabia.png" alt="Arabia Saudita">
+                    <span class="country-name">Arabia Saudita</span>
+                    <span class="country-group">Grupo A</span>
+                </div>
+                <div class="card-filters">
+                    <button class="filter-btn original active" onclick="applyFilter('video11','original',this)">ORIGINAL</button>
+                    <button class="filter-btn blur"      onclick="applyFilter('video11','blur',this)">BLUR</button>
+                    <button class="filter-btn pixelated" onclick="applyFilter('video11','pixelated',this)">SAT</button>
+                    <button class="filter-btn thermal"   onclick="applyFilter('video11','thermal',this)">TERM</button>
+                    <button class="filter-btn cold"      onclick="applyFilter('video11','cold',this)">FRÍO</button>
+                    <label class="filter-btn upload" title="Subir video">
+                        <i class="fa-solid fa-upload"></i>
+                        <input type="file" accept="video/*" onchange="uploadVideo('video11',this)">
+                    </label>
+                </div>
+                <div class="card-media">
+                    <div class="video-wrapper">
+                        <video id="video11" loop muted playsinline>
+                            <source src="media/videos/ArabiaVid.mp4" type="video/mp4">
+                        </video>
+                        <div class="play-button" onclick="togglePlay('video11',this)"></div>
+                    </div>
+                </div>
+                <!-- FOTOS -->
+                <div class="card-photos">
+                    <div class="photos-header" onclick="togglePhotos(this)">
+                        <div class="photos-header-left">
+                            <i class="fa-solid fa-images"></i>
+                            <span class="photos-label">Fotos del equipo</span>
+                        </div>
+                        <i class="fa-solid fa-chevron-down photos-toggle-icon"></i>
+                    </div>
+                    <div class="photos-grid-wrapper">
+                        <div class="photos-grid">
+                            <div class="photo-item" onclick="openLightbox(this)">
+                                <img src="media/arabiasauditafc.jpg" alt="Arabia Saudita FC">
+                            </div>
+                            <div class="photo-item" onclick="openLightbox(this)">
+                                <img src="media/Flag_of_Saudi_Arabia.png" alt="Arabia Saudita FC 2">
+                            </div>
+                            <div class="photo-item" onclick="openLightbox(this)">
+                                <img src="media/ArabiaLogo.png" alt="Arabia Saudita FC 3">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ══════════════════════════════════════════
+                 TARJETA 12 — SUIZA 🇨🇭
+            ══════════════════════════════════════════ -->
+            <div class="card">
+                <div class="country-label">
+                    <img class="country-flag" src="media/Flag_of_Suiza.png" alt="Suiza">
+                    <span class="country-name">Suiza</span>
+                    <span class="country-group">Grupo A</span>
+                </div>
+                <div class="card-filters">
+                    <button class="filter-btn original active" onclick="applyFilter('video12','original',this)">ORIGINAL</button>
+                    <button class="filter-btn blur"      onclick="applyFilter('video12','blur',this)">BLUR</button>
+                    <button class="filter-btn pixelated" onclick="applyFilter('video12','pixelated',this)">SAT</button>
+                    <button class="filter-btn thermal"   onclick="applyFilter('video12','thermal',this)">TERM</button>
+                    <button class="filter-btn cold"      onclick="applyFilter('video12','cold',this)">FRÍO</button>
+                    <label class="filter-btn upload" title="Subir video">
+                        <i class="fa-solid fa-upload"></i>
+                        <input type="file" accept="video/*" onchange="uploadVideo('video12',this)">
+                    </label>
+                </div>
+                <div class="card-media">
+                    <div class="video-wrapper">
+                        <video id="video12" loop muted playsinline>
+                            <source src="media/videos/SuizaVid.mp4" type="video/mp4">
+                        </video>
+                        <div class="play-button" onclick="togglePlay('video12',this)"></div>
+                    </div>
+                </div>
+                <!-- FOTOS -->
+                <div class="card-photos">
+                    <div class="photos-header" onclick="togglePhotos(this)">
+                        <div class="photos-header-left">
+                            <i class="fa-solid fa-images"></i>
+                            <span class="photos-label">Fotos del equipo</span>
+                        </div>
+                        <i class="fa-solid fa-chevron-down photos-toggle-icon"></i>
+                    </div>
+                    <div class="photos-grid-wrapper">
+                        <div class="photos-grid">
+                            <div class="photo-item" onclick="openLightbox(this)">
+                                <img src="media/suizafc.jpg" alt="Suiza FC">
+                            </div>
+                            <div class="photo-item" onclick="openLightbox(this)">
+                                <img src="media/Flag_of_Suiza.png" alt="Suiza FC 2">
+                            </div>
+                            <div class="photo-item" onclick="openLightbox(this)">
+                                <img src="media/SuizaLogo.png" alt="Suiza FC 3">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div><!-- /content-list -->
+
+        <footer class="main-footer">Eliud / Joshua</footer>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox-overlay" id="lightbox" onclick="closeLightbox(event)">
+        <div>
+            <div class="lightbox-img-wrapper">
+                <img id="lightbox-img" src="" alt="">
+                <div class="lightbox-close" onclick="closeLightboxBtn()">
+                    <i class="fa-solid fa-xmark"></i>
+                </div>
+            </div>
+            <p class="lightbox-caption" id="lightbox-caption"></p>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

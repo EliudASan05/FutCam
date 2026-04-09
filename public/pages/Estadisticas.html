@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="theme-color" content="#0a0528">
+    <title>FutCam - Estadísticas</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/estadisticas.css">
+</head>
+<body>
+    <div class="container">
+        <header class="main-header">
+            <img src="../media/FutCam.png" alt="FutCam Logo" />
+            <h1 class="site-title">FutCam</h1>
+        </header>
+
+        <div class="top-menu">
+            
+            <div class="menu-icon" title="Videos"  onclick="window.location.href='../index.html'"><i class="fa-solid fa-video"></i></div>
+            <div class="menu-icon" title="Info"    onclick="window.location.href='../pages/ModeloAR.html'"><i class="fa-solid fa-cube"></i></div>
+            <div class="menu-icon active" title="Estadísticas"><i class="fa-solid fa-chart-bar"></i></div>
+            <div class="menu-icon" title="Objetivos" onclick="window.location.href='../pages/Tareas.html'"><i class="fa-solid fa-bullseye"></i></div>
+            <div class="menu-icon" title="Manual" onclick="window.location.href='../pages/Manual.html'"><i class="fa-solid fa-book-open"></i></div>
+        </div>
+
+        <div class="matches-container">
+            <div class="live-header">
+                <h2>Partidos recientes</h2>
+            </div>
+
+            <p class="update-timer">Actualizado hace <span id="updateTime">0</span> seg</p>
+
+            <div class="jornada-filters">
+                <button class="jornada-btn active" onclick="filtrarJornada(0,this)">Todos</button>
+                <button class="jornada-btn" onclick="filtrarJornada(1,this)">J1</button>
+                <button class="jornada-btn" onclick="filtrarJornada(2,this)">J2</button>
+                <button class="jornada-btn" onclick="filtrarJornada(3,this)">J3</button>
+            </div>
+
+            <div id="matchesContainer"></div>
+        </div>
+
+        <footer class="main-footer">Eliud / Joshua</footer>
+    </div>
+    <script src="../js/estadisticas.js"></script>
+</body>
+</html>

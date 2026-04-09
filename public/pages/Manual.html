@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="theme-color" content="#0a0528">
+    <title>FutCam - Manual de Usuario</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/Manual.css">
+</head>
+<body>
+<div class="container">
+
+    <!-- ── Header ──────────────────────────────────────────── -->
+    <header class="main-header">
+        <img src="../media/FutCam.png" alt="FutCam Logo" onerror="this.style.display='none'">
+        <h1 class="site-title">FutCam</h1>
+    </header>
+
+    <!-- ── Menú de navegación ─────────────────────────────── -->
+    <nav class="top-menu">
+        <div class="menu-icon" title="Videos" onclick="window.location.href='../index.html'">
+            <i class="fa-solid fa-video"></i>
+        </div>
+        <div class="menu-icon" title="Modelo AR" onclick="window.location.href='../pages/ModeloAR.html'">
+            <i class="fa-solid fa-cube"></i>
+        </div>
+        <div class="menu-icon" title="Estadísticas" onclick="window.location.href='../pages/Estadisticas.html'">
+            <i class="fa-solid fa-chart-bar"></i>
+        </div>
+        <div class="menu-icon" title="Objetivos" onclick="window.location.href='../pages/Tareas.html'">
+            <i class="fa-solid fa-bullseye"></i>
+        </div>
+        <div class="menu-icon active" title="Manual">
+            <i class="fa-solid fa-book-open"></i>
+        </div>
+    </nav>
+
+    <!-- ── Hero ───────────────────────────────────────────── -->
+    <div class="manual-hero">
+        <div class="manual-hero-badge">
+            <i class="fa-solid fa-book-open" style="font-size:0.65rem;"></i>
+            Manual de Usuario
+        </div>
+        <h1 class="manual-title">Guía Completa <span>FutCam</span></h1>
+        <p class="manual-sub">Aprende a usar todas las funciones de la app: videos, AR, estadísticas y quiz del Mundial 2026.</p>
+        <div class="version-bar">
+            <div class="version-chip"><i class="fa-solid fa-code-branch"></i> Versión 1.0</div>
+            <div class="version-chip"><i class="fa-solid fa-calendar"></i> Junio 2026</div>
+            <div class="version-chip"><i class="fa-solid fa-mobile-screen"></i> Mobile First</div>
+        </div>
+    </div>
+
+    <!-- ── Tabla de contenidos ────────────────────────────── -->
+    <div class="toc-card">
+        <div class="toc-title">
+            <i class="fa-solid fa-list" style="font-size:0.7rem;"></i>
+            Contenido
+        </div>
+        <div class="toc-grid">
+            <a class="toc-item" href="#sec-inicio">
+                <div class="toc-num">1</div>
+                <span class="toc-label">Primeros pasos</span>
+            </a>
+            <a class="toc-item" href="#sec-videos">
+                <div class="toc-num">2</div>
+                <span class="toc-label">Videos &amp; filtros</span>
+            </a>
+            <a class="toc-item" href="#sec-ar">
+                <div class="toc-num">3</div>
+                <span class="toc-label">Escáner AR 3D</span>
+            </a>
+            <a class="toc-item" href="#sec-stats">
+                <div class="toc-num">4</div>
+                <span class="toc-label">Estadísticas</span>
+            </a>
+            <a class="toc-item" href="#sec-quiz">
+                <div class="toc-num">5</div>
+                <span class="toc-label">Quiz Mundial</span>
+            </a>
+            <a class="toc-item" href="#sec-ref">
+                <div class="toc-num">6</div>
+                <span class="toc-label">Referencia rápida</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- ══════════════════════════════════════════
+         SECCIÓN 1 — PRIMEROS PASOS
+    ══════════════════════════════════════════ -->
+    <section class="section" id="sec-inicio">
+        <div class="section-header">
+            <div class="section-icon"><i class="fa-solid fa-rocket"></i></div>
+            <div class="section-title-wrap">
+                <h2>Primeros Pasos</h2>
+                <span>Bienvenido a FutCam</span>
+            </div>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-card-header">
+                <div class="feat-icon blue"><i class="fa-solid fa-compass"></i></div>
+                <div class="feat-title">¿Qué es FutCam?</div>
+                <span class="feat-badge core">CORE</span>
+            </div>
+            <p class="feat-desc">
+                FutCam es una aplicación web interactiva temática del <strong style="color:#fff;">Mundial 2026</strong>.
+                Combina videos de selecciones, realidad aumentada con modelos 3D, estadísticas en vivo de partidos y un quiz de trivia futbolera. Todo sin necesidad de instalar nada — funciona directo desde tu navegador.
+            </p>
+        </div>
+
+        <div class="section-divider">Navegación principal</div>
+
+        <!-- Mockup del menú -->
+        <div class="mockup-wrap">
+            <div class="mockup-topbar">
+                <div class="mockup-dot r"></div>
+                <div class="mockup-dot y"></div>
+                <div class="mockup-dot g"></div>
+                <div class="mockup-url">futcam.app / main.html</div>
+            </div>
+            <div class="mockup-body">
+                <div class="sim-menu">
+                    <div class="sim-btn active-sim"><i class="fa-solid fa-video"></i></div>
+                    <div class="sim-btn"><i class="fa-solid fa-cube"></i></div>
+                    <div class="sim-btn"><i class="fa-solid fa-chart-bar"></i></div>
+                    <div class="sim-btn"><i class="fa-solid fa-bullseye"></i></div>
+                    <div class="sim-btn"><i class="fa-solid fa-book-open"></i></div>
+                </div>
+                <p style="text-align:center; font-size:0.7rem; color:var(--muted); margin-top:4px;">El ícono activo se ilumina en azul cian</p>
+            </div>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-card-header">
+                <div class="feat-icon blue"><i class="fa-solid fa-bars"></i></div>
+                <div class="feat-title">Menú de navegación</div>
+            </div>
+            <div class="steps-list">
+                <div class="step-row">
+                    <div class="step-dot"><i class="fa-solid fa-video" style="font-size:0.55rem;"></i></div>
+                    <p class="step-text"><strong>Videos</strong> — Pantalla principal con clips de las 12 selecciones del grupo, filtros de imagen y galería de fotos.</p>
+                </div>
+                <div class="step-row">
+                    <div class="step-dot"><i class="fa-solid fa-cube" style="font-size:0.55rem;"></i></div>
+                    <p class="step-text"><strong>Cubo (AR)</strong> — Escáner de realidad aumentada. Apunta a una imagen del torneo para ver el modelo 3D.</p>
+                </div>
+                <div class="step-row">
+                    <div class="step-dot"><i class="fa-solid fa-chart-bar" style="font-size:0.55rem;"></i></div>
+                    <p class="step-text"><strong>Estadísticas</strong> — Resultados, marcadores en vivo y calendario de partidos por jornada.</p>
+                </div>
+                <div class="step-row">
+                    <div class="step-dot"><i class="fa-solid fa-bullseye" style="font-size:0.55rem;"></i></div>
+                    <p class="step-text"><strong>Quiz</strong> — Trivia de fútbol en tres niveles de dificultad con datos curiosos al responder.</p>
+                </div>
+                <div class="step-row">
+                    <div class="step-dot"><i class="fa-solid fa-book-open" style="font-size:0.55rem;"></i></div>
+                    <p class="step-text"><strong>Manual</strong> — Esta guía. Regresa aquí cuando necesites ayuda con cualquier función.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="tip-box">
+            <i class="fa-solid fa-lightbulb"></i>
+            <p>Para la mejor experiencia, usa <strong>Chrome en Android</strong> o <strong>Safari en iPhone</strong>. La función AR requiere permiso de cámara — acéptalo cuando el navegador lo solicite.</p>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         SECCIÓN 2 — VIDEOS & FILTROS
+    ══════════════════════════════════════════ -->
+    <section class="section" id="sec-videos">
+        <div class="section-header">
+            <div class="section-icon"><i class="fa-solid fa-video"></i></div>
+            <div class="section-title-wrap">
+                <h2>Videos &amp; Filtros</h2>
+                <span>Pantalla principal · main.html</span>
+            </div>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-card-header">
+                <div class="feat-icon blue"><i class="fa-solid fa-play"></i></div>
+                <div class="feat-title">Reproducir un video</div>
+                <span class="feat-badge core">CORE</span>
+            </div>
+            <p class="feat-desc">Cada tarjeta muestra la bandera, nombre del equipo y su grupo. Toca el botón circular de play sobre el video para reproducirlo. Toca de nuevo para pausarlo.</p>
+            <div class="steps-list">
+                <div class="step-row">
+                    <div class="step-dot">1</div>
+                    <p class="step-text">Desplázate por las tarjetas hasta encontrar el equipo que te interesa.</p>
+                </div>
+                <div class="step-row">
+                    <div class="step-dot">2</div>
+                    <p class="step-text">Toca el <strong>botón de play</strong> centrado sobre la imagen del video.</p>
+                </div>
+                <div class="step-row">
+                    <div class="step-dot">3</div>
+                    <p class="step-text">El botón cambia a icono de pausa mientras el video corre en bucle.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-card-header">
+                <div class="feat-icon purple"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                <div class="feat-title">Filtros de imagen</div>
+                <span class="feat-badge core">CORE</span>
+            </div>
+            <p class="feat-desc">Cada tarjeta tiene 5 filtros de visualización en tiempo real, aplicables mientras el video corre.</p>
+
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:7px; margin:10px 0;">
+                <div style="background:rgba(102,126,234,0.15); border:1px solid rgba(102,126,234,0.3); border-radius:9px; padding:9px; text-align:center;">
+                    <div style="font-size:0.7rem; font-weight:700; color:#9aadff; margin-bottom:3px;">ORIGINAL</div>
+                    <div style="font-size:0.68rem; color:var(--muted);">Sin procesado</div>
+                </div>
+                <div style="background:rgba(137,247,254,0.12); border:1px solid rgba(137,247,254,0.25); border-radius:9px; padding:9px; text-align:center;">
+                    <div style="font-size:0.7rem; font-weight:700; color:#89f7fe; margin-bottom:3px;">BLUR</div>
+                    <div style="font-size:0.68rem; color:var(--muted);">Desenfoque suave</div>
+                </div>
+                <div style="background:rgba(250,112,154,0.12); border:1px solid rgba(250,112,154,0.25); border-radius:9px; padding:9px; text-align:center;">
+                    <div style="font-size:0.7rem; font-weight:700; color:#fa709a; margin-bottom:3px;">SAT</div>
+                    <div style="font-size:0.68rem; color:var(--muted);">Saturación + píxeles</div>
+                </div>
+                <div style="background:rgba(255,8,68,0.1); border:1px solid rgba(255,8,68,0.2); border-radius:9px; padding:9px; text-align:center;">
+                    <div style="font-size:0.7rem; font-weight:700; color:#ff8899; margin-bottom:3px;">TERM</div>
+                    <div style="font-size:0.68rem; color:var(--muted);">Visión térmica</div>
+                </div>
+                <div style="grid-column:1/-1; background:rgba(168,230,207,0.1); border:1px solid rgba(168,230,207,0.2); border-radius:9px; padding:9px; text-align:center;">
+                    <div style="font-size:0.7rem; font-weight:700; color:#a8e6cf; margin-bottom:3px;">FRÍO</div>
+                    <div style="font-size:0.68rem; color:var(--muted);">Tonos azules fríos</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-card-header">
+                <div class="feat-icon green"><i class="fa-solid fa-upload"></i></div>
+                <div class="feat-title">Subir tu propio video</div>
+                <span class="feat-badge new">NUEVO</span>
+            </div>
+            <p class="feat-desc">¿Tienes un clip guardado? El botón con ícono de nube permite reemplazar el video de cualquier tarjeta con uno de tu galería.</p>
+            <div class="steps-list">
+                <div class="step-row">
+                    <div class="step-dot">1</div>
+                    <p class="step-text">Toca el botón <strong>↑ (nube)</strong> en la fila de filtros de la tarjeta deseada.</p>
+                </div>
+                <div class="step-row">
+                    <div class="step-dot">2</div>
+                    <p class="step-text">Selecciona un archivo de video de tu dispositivo (MP4, MOV, etc.).</p>
+                </div>
+                <div class="step-row">
+                    <div class="step-dot">3</div>
+                    <p class="step-text">El video se carga automáticamente y empieza a reproducirse. Los filtros siguen funcionando sobre tu clip.</p>
+                </div>
+            </div>
+            <div class="warn-box" style="margin-top:10px;">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                <p>El video subido <strong>no se guarda permanentemente</strong>. Al recargar la página vuelve al video original de la selección.</p>
+            </div>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-card-header">
+                <div class="feat-icon gold"><i class="fa-solid fa-images"></i></div>
+                <div class="feat-title">Galería de fotos</div>
+            </div>
+            <p class="feat-desc">Cada tarjeta tiene una galería plegable debajo del video. Toca el encabezado "Fotos del equipo" para expandirla. Toca cualquier foto para verla en pantalla completa (lightbox).</p>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         SECCIÓN 3 — ESCÁNER AR
+    ══════════════════════════════════════════ -->
+    <section class="section" id="sec-ar">
+        <div class="section-header">
+            <div class="section-icon"><i class="fa-solid fa-cube"></i></div>
+            <div class="section-title-wrap">
+                <h2>Escáner AR 3D</h2>
+                <span>Realidad aumentada · ModeloAR.html</span>
+            </div>
+        </div>
+
+        <!-- Mockup del orbe -->
+        <div class="mockup-wrap">
+            <div class="mockup-topbar">
+                <div class="mockup-dot r"></div>
+                <div class="mockup-dot y"></div>
+                <div class="mockup-dot g"></div>
+                <div class="mockup-url">futcam.app / ModeloAR.html</div>
+            </div>
+            <div class="mockup-body" style="text-align:center; padding: 20px;">
+                <div class="sim-orb">
+                    <div class="sim-orb-ring r1"></div>
+                    <div class="sim-orb-ring r2"></div>
+                    <i class="fa-solid fa-vr-cardboard" style="color:var(--cyan); font-size:1.8rem; position:relative; z-index:2;"></i>
+                </div>
+                <div style="font-size:0.78rem; font-weight:700; color:#fff; margin-bottom:4px; font-family:'Orbitron',sans-serif;">Escáner AR</div>
+                <div style="font-size:0.68rem; color:var(--muted);">Apunta la cámara a tu imagen objetivo</div>
+                <div style="margin-top:12px; background: linear-gradient(135deg, var(--cyan), var(--cyan2)); border-radius:10px; padding:8px 20px; display:inline-block; font-size:0.75rem; font-weight:700; color:#fff; font-family:'Orbitron',sans-serif; letter-spacing:1px;">
+                    <i class="fa-solid fa-camera" style="margin-right:6px;"></i>INICIAR AR
+                </div>
+            </div>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-card-header">
+                <div class="feat-icon blue"><i class="fa-solid fa-magnifying-glass"></i></div>
+                <div class="feat-title">¿Cómo funciona el AR?</div>
+                <span class="feat-badge beta">AR</span>
+            </div>
+            <p class="feat-desc">La app usa <strong style="color:#fff;">MindAR + Three.js</strong> para detectar imágenes físicas (logos, camisetas) y superponer un modelo 3D animado en tiempo real.</p>
+
+            <!-- Flujo de uso -->
+            <div class="flow-wrap" style="margin-top:12px;">
+                <div class="flow-step">
+                    <div class="flow-circle"><i class="fa-solid fa-image"></i></div>
+                    <div class="flow-label">Prepara imagen</div>
+                </div>
+                <div class="flow-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                <div class="flow-step">
+                    <div class="flow-circle"><i class="fa-solid fa-camera"></i></div>
+                    <div class="flow-label">Inicia AR</div>
+                </div>
+                <div class="flow-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                <div class="flow-step">
+                    <div class="flow-circle"><i class="fa-solid fa-crosshairs"></i></div>
+                    <div class="flow-label">Apunta al logo</div>
+                </div>
+                <div class="flow-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                <div class="flow-step">
+                    <div class="flow-circle"><i class="fa-solid fa-cube"></i></div>
+                    <div class="flow-label">Modelo 3D</div>
+                </div>
+                <div class="flow-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                <div class="flow-step">
+                    <div class="flow-circle"><i class="fa-solid fa-hand-pointer"></i></div>
+                    <div class="flow-label">Interactúa</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-divider">Paso a paso</div>
+
+        <div class="feature-card">
+            <div class="feature-card-header">
+                <div class="feat-icon blue"><i class="fa-solid fa-list-ol"></i></div>
+                <div class="feat-title">Cómo usar el escáner</div>
+            </div>
+            <div class="steps-list">
+                <div class="step-row">
+                    <div class="step-dot">1</div>
+                    <p class="step-text">Navega al ícono del <strong>cubo</strong> en el menú superior.</p>
+                </div>
+                <div class="step-row">
+                    <div class="step-dot">2</div>
+                    <p class="step-text">Toca <strong>INICIAR AR</strong>. Acepta el permiso de cámara cuando el navegador lo pida.</p>
+                </div>
+                <div class="step-row">
+                    <div class="step-dot">3</div>
+                    <p class="step-text">Apunta la cámara al <strong>logo o imagen objetivo</strong> del torneo (logo FutCam, camiseta, bandera).</p>
+                </div>
+                <div class="step-row">
+                    <div class="step-dot">4</div>
+                    <p class="step-text">Mantén la imagen centrada en el marco parpadeante. Al detectarla verás el <strong>toast verde "¡Imagen detectada!"</strong> y el modelo 3D aparece.</p>
+                </div>
+                <div class="step-row">
+                    <div class="step-dot">5</div>
+                    <p class="step-text">Usa los controles inferiores para personalizar la experiencia (ver tabla abajo).</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-card-header">
+                <div class="feat-icon purple"><i class="fa-solid fa-sliders"></i></div>
+                <div class="feat-title">Controles en pantalla AR</div>
+            </div>
+            <table class="qref-table" style="margin-top:8px;">
+                <thead>
+                    <tr>
+                        <th>Botón</th>
+                        <th>Función</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><i class="fa-solid fa-play" style="color:var(--cyan); font-size:0.7rem;"></i> Animar</td>
+                        <td>Alterna entre la pose estática y la animación de baile del personaje 3D.</td>
+                    </tr>
+                    <tr>
+                        <td><i class="fa-solid fa-sparkles" style="color:var(--cyan); font-size:0.7rem;"></i> Efectos</td>
+                        <td>Activa/desactiva lluvia de confetti alrededor del modelo.</td>
+                    </tr>
+                    <tr>
+                        <td><i class="fa-solid fa-plus" style="color:#19d64a; font-size:0.7rem;"></i> Tamaño+</td>
+                        <td>Agranda el modelo 3D en un 20% por toque.</td>
+                    </tr>
+                    <tr>
+                        <td><i class="fa-solid fa-minus" style="color:#ff8844; font-size:0.7rem;"></i> Tamaño-</td>
+                        <td>Reduce el modelo en un 20% por toque.</td>
+                    </tr>
+                    <tr>
+                        <td><i class="fa-solid fa-circle-info" style="color:var(--cyan); font-size:0.7rem;"></i> Info</td>
+                        <td>Abre el panel con capital, idioma, continente y una curiosidad del país detectado.</td>
+                    </tr>
+                    <tr>
+                        <td><i class="fa-solid fa-xmark" style="color:#ff5555; font-size:0.7rem;"></i> Salir</td>
+                        <td>Cierra la cámara AR y regresa a la pantalla de inicio del escáner.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-card-header">
+                <div class="feat-icon gold"><i class="fa-solid fa-globe"></i></div>
+                <div class="feat-title">Países disponibles (12 targets)</div>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:6px; margin-top:6px;">
+                <span style="background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.1); border-radius:8px; padding:4px 10px; font-size:0.7rem; color:#ccc;">🇲🇽 México</span>
+                <span style="background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.1); border-radius:8px; padding:4px 10px; font-size:0.7rem; color:#ccc;">🇰🇷 Corea del Sur</span>
+                <span style="background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.1); border-radius:8px; padding:4px 10px; font-size:0.7rem; color:#ccc;">🇵🇱 Polonia</span>
+                <span style="background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.1); border-radius:8px; padding:4px 10px; font-size:0.7rem; color:#ccc;">🇨🇴 Colombia</span>
+                <span style="background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.1); border-radius:8px; padding:4px 10px; font-size:0.7rem; color:#ccc;">🇺🇦 Ucrania</span>
+                <span style="background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.1); border-radius:8px; padding:4px 10px; font-size:0.7rem; color:#ccc;">🇨🇻 Cabo Verde</span>
+                <span style="background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.1); border-radius:8px; padding:4px 10px; font-size:0.7rem; color:#ccc;">🇹🇳 Túnez</span>
+                <span style="background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.1); border-radius:8px; padding:4px 10px; font-size:0.7rem; color:#ccc;">🇺🇿 Uzbekistán</span>
+                <span style="background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.1); border-radius:8px; padding:4px 10px; font-size:0.7rem; color:#ccc;">🇿🇦 Sudáfrica</span>
+                <span style="background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.1); border-radius:8px; padding:4px 10px; font-size:0.7rem; color:#ccc;">🇸🇦 Arabia Saudita</span>
+                <span style="background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.1); border-radius:8px; padding:4px 10px; font-size:0.7rem; color:#ccc;">🇨🇭 Suiza</span>
+                <span style="background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.1); border-radius:8px; padding:4px 10px; font-size:0.7rem; color:#ccc;">🇯🇵 Japón</span>
+            </div>
+        </div>
+
+        <div class="tip-box">
+            <i class="fa-solid fa-lightbulb"></i>
+            <p><strong>Consejo de detección:</strong> Usa buena iluminación, mantén la imagen plana (sin arrugas), y mantén la cámara a unos 20–40 cm de la imagen. Si la imagen se mueve o pierde el foco, el modelo desaparece automáticamente.</p>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         SECCIÓN 4 — ESTADÍSTICAS
+    ══════════════════════════════════════════ -->
+    <section class="section" id="sec-stats">
+        <div class="section-header">
+            <div class="section-icon"><i class="fa-solid fa-chart-bar"></i></div>
+            <div class="section-title-wrap">
+                <h2>Estadísticas</h2>
+                <span>Partidos del torneo · Estadisticas.html</span>
+            </div>
+        </div>
+
+        <!-- Mockup de partido -->
+        <div class="mockup-wrap">
+            <div class="mockup-topbar">
+                <div class="mockup-dot r"></div>
+                <div class="mockup-dot y"></div>
+                <div class="mockup-dot g"></div>
+                <div class="mockup-url">futcam.app / Estadisticas.html</div>
+            </div>
+            <div class="mockup-body">
+                <div class="sim-card">
+                    <div class="sim-match">
+                        <div class="sim-team">
+                            <div class="sim-flag">🇲🇽</div>
+                            <div class="sim-name">México</div>
+                        </div>
+                        <div class="sim-score">2</div>
+                        <div class="sim-sep">—</div>
+                        <div class="sim-score">0</div>
+                        <div class="sim-team">
+                            <div class="sim-flag">🇿🇦</div>
+                            <div class="sim-name">Sudáfrica</div>
+                        </div>
+                    </div>
+                    <div class="sim-status status-fin">Finalizado · 11 Jun 2026 · Azteca, CDMX</div>
+                </div>
+                <div class="sim-card">
+                    <div class="sim-match">
+                        <div class="sim-team">
+                            <div class="sim-flag">🇵🇱</div>
+                            <div class="sim-name">Polonia</div>
+                        </div>
+                        <div class="sim-score" style="color:var(--cyan);">VS</div>
+                        <div class="sim-team">
+                            <div class="sim-flag">🇨🇴</div>
+                            <div class="sim-name">Colombia</div>
+                        </div>
+                    </div>
+                    <div class="sim-status status-live">● En vivo · 17 Jun 2026</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-card-header">
+                <div class="feat-icon blue"><i class="fa-solid fa-calendar-days"></i></div>
+                <div class="feat-title">Partidos del grupo</div>
+                <span class="feat-badge core">CORE</span>
+            </div>
+            <p class="feat-desc">La sección muestra los <strong style="color:#fff;">12 partidos</strong> del grupo en orden cronológico. Cada tarjeta incluye sede, fecha, hora y marcador. Los estados posibles son:</p>
+
+            <div style="display:flex; flex-direction:column; gap:7px; margin-top:10px;">
+                <div style="display:flex; align-items:center; gap:10px;">
+                    <span style="background:rgba(120,120,120,0.2); color:#aaa; font-size:0.65rem; font-weight:700; padding:2px 9px; border-radius:8px; white-space:nowrap;">Finalizado</span>
+                    <span style="font-size:0.78rem; color:#aab0c8;">El partido ya se jugó. Muestra el marcador final.</span>
+                </div>
+                <div style="display:flex; align-items:center; gap:10px;">
+                    <span style="background:rgba(255,40,40,0.2); color:#ff5555; font-size:0.65rem; font-weight:700; padding:2px 9px; border-radius:8px; white-space:nowrap;">● En vivo</span>
+                    <span style="font-size:0.78rem; color:#aab0c8;">Partido en curso. El marcador se simula con actualizaciones.</span>
+                </div>
+                <div style="display:flex; align-items:center; gap:10px;">
+                    <span style="background:rgba(0,212,255,0.15); color:var(--cyan); font-size:0.65rem; font-weight:700; padding:2px 9px; border-radius:8px; white-space:nowrap;">Próximo</span>
+                    <span style="font-size:0.78rem; color:#aab0c8;">Aún no jugado. Muestra VS y la fecha programada.</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-card-header">
+                <div class="feat-icon green"><i class="fa-solid fa-filter"></i></div>
+                <div class="feat-title">Filtro por jornada</div>
+            </div>
+            <p class="feat-desc">Los botones <strong style="color:#fff;">Todos / J1 / J2 / J3</strong> filtran los partidos por jornada. El botón activo se ilumina en azul cian. Toca <em>Todos</em> para ver el calendario completo con separadores de jornada.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-card-header">
+                <div class="feat-icon red"><i class="fa-solid fa-rotate"></i></div>
+                <div class="feat-title">Actualización automática</div>
+            </div>
+            <p class="feat-desc">El contador "Actualizado hace X seg" se incrementa cada segundo. Cada 30 segundos hay una simulación de gol (30% de probabilidad) en el partido marcado como <em>En vivo</em>. No se necesita recargar la página.</p>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         SECCIÓN 5 — QUIZ
+    ══════════════════════════════════════════ -->
+    <section class="section" id="sec-quiz">
+        <div class="section-header">
+            <div class="section-icon"><i class="fa-solid fa-bullseye"></i></div>
+            <div class="section-title-wrap">
+                <h2>Quiz Mundial</h2>
+                <span>Trivia de fútbol · Tareas.html</span>
+            </div>
+        </div>
+
+        <!-- Mockup quiz -->
+        <div class="mockup-wrap">
+            <div class="mockup-topbar">
+                <div class="mockup-dot r"></div>
+                <div class="mockup-dot y"></div>
+                <div class="mockup-dot g"></div>
+                <div class="mockup-url">futcam.app / Tareas.html</div>
+            </div>
+            <div class="mockup-body">
+                <div class="sim-quiz-card">
+                    <div style="font-size:0.6rem; color:var(--cyan); font-weight:700; letter-spacing:1.5px; margin-bottom:6px;">PREGUNTA 3 / 8</div>
+                    <div class="sim-question">¿Cuántos goles marcó Just Fontaine en el Mundial 1958?</div>
+                    <div class="sim-option correct">
+                        <div class="sim-opt-letter" style="background:#19d64a; color:#fff;">B</div>
+                        13 goles
+                    </div>
+                    <div class="sim-option wrong">
+                        <div class="sim-opt-letter" style="background:#e23b2e; color:#fff;">C</div>
+                        10 goles
+                    </div>
+                    <div style="background:rgba(0,212,255,0.07); border:1px solid rgba(0,212,255,0.2); border-radius:8px; padding:8px 10px; margin-top:8px; font-size:0.68rem; color:#c0d8e8;">
+                        <i class="fa-solid fa-lightbulb" style="color:var(--cyan); margin-right:6px;"></i>
+                        Fontaine marcó 13 goles en un solo Mundial (Francia 1958), récord absoluto.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-card-header">
+                <div class="feat-icon blue"><i class="fa-solid fa-star"></i></div>
+                <div class="feat-title">Niveles de dificultad</div>
+                <span class="feat-badge core">CORE</span>
+            </div>
+            <p class="feat-desc">El quiz tiene <strong style="color:#fff;">8 preguntas</strong> en 3 niveles distintos. Las preguntas se ordenan aleatoriamente cada vez que juegas.</p>
+
+            <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:10px;">
+                <div style="flex:1; min-width:90px; background:#19d64a; border-radius:12px; padding:10px; text-align:center;">
+                    <i class="fa-solid fa-star" style="color:#fff; font-size:0.9rem;"></i>
+                    <div style="font-size:0.7rem; font-weight:700; color:#fff; margin-top:4px;">FÁCIL</div>
+                    <div style="font-size:0.62rem; color:rgba(255,255,255,0.8);">Historia básica del Mundial</div>
+                </div>
+                <div style="flex:1; min-width:90px; background:#e2a94b; border-radius:12px; padding:10px; text-align:center;">
+                    <i class="fa-solid fa-star-half-stroke" style="color:#222; font-size:0.9rem;"></i>
+                    <div style="font-size:0.7rem; font-weight:700; color:#222; margin-top:4px;">INTERMEDIO</div>
+                    <div style="font-size:0.62rem; color:rgba(0,0,0,0.6);">Récords y estadísticas</div>
+                </div>
+                <div style="flex:1; min-width:90px; background:#e23b2e; border-radius:12px; padding:10px; text-align:center;">
+                    <i class="fa-solid fa-skull" style="color:#fff; font-size:0.9rem;"></i>
+                    <div style="font-size:0.7rem; font-weight:700; color:#fff; margin-top:4px;">DIFÍCIL</div>
+                    <div style="font-size:0.62rem; color:rgba(255,255,255,0.8);">Datos muy específicos</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-card-header">
+                <div class="feat-icon purple"><i class="fa-solid fa-gamepad"></i></div>
+                <div class="feat-title">Cómo jugar</div>
+            </div>
+            <div class="steps-list">
+                <div class="step-row">
+                    <div class="step-dot">1</div>
+                    <p class="step-text">Elige una de las tres tarjetas de dificultad (<strong>Fácil, Intermedio o Difícil</strong>).</p>
+                </div>
+                <div class="step-row">
+                    <div class="step-dot">2</div>
+                    <p class="step-text">Lee la pregunta y selecciona una de las <strong>4 opciones</strong>. Una sola puede ser correcta.</p>
+                </div>
+                <div class="step-row">
+                    <div class="step-dot">3</div>
+                    <p class="step-text">La opción correcta se ilumina en verde; la incorrecta en rojo si fallaste. Aparece un <strong>dato curioso</strong> relacionado.</p>
+                </div>
+                <div class="step-row">
+                    <div class="step-dot">4</div>
+                    <p class="step-text">Toca <strong>Siguiente</strong> para avanzar. Al terminar las 8 preguntas ves tu puntuación y precisión.</p>
+                </div>
+                <div class="step-row">
+                    <div class="step-dot">5</div>
+                    <p class="step-text">Puedes <strong>Jugar de nuevo</strong> (misma dificultad, orden aleatorio) o <strong>Volver al inicio</strong>.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-card-header">
+                <div class="feat-icon gold"><i class="fa-solid fa-trophy"></i></div>
+                <div class="feat-title">Pantalla de resultados</div>
+            </div>
+            <p class="feat-desc">Al finalizar las 8 preguntas se muestra tu puntaje junto a un emoji y mensaje según tu desempeño:</p>
+            <div style="display:flex; flex-direction:column; gap:6px; margin-top:8px; font-size:0.78rem;">
+                <div style="display:flex; align-items:center; gap:8px;"><span style="font-size:1.1rem;">🏆</span> <span style="color:#fff; font-weight:600;">¡Perfecto!</span> <span style="color:var(--muted);">— 100% de aciertos</span></div>
+                <div style="display:flex; align-items:center; gap:8px;"><span style="font-size:1.1rem;">⚽</span> <span style="color:#fff; font-weight:600;">¡Muy bien!</span> <span style="color:var(--muted);">— 75% o más</span></div>
+                <div style="display:flex; align-items:center; gap:8px;"><span style="font-size:1.1rem;">👏</span> <span style="color:#fff; font-weight:600;">Bien hecho</span> <span style="color:var(--muted);">— 50% o más</span></div>
+                <div style="display:flex; align-items:center; gap:8px;"><span style="font-size:1.1rem;">💪</span> <span style="color:#fff; font-weight:600;">Sigue intentando</span> <span style="color:var(--muted);">— 25% o más</span></div>
+                <div style="display:flex; align-items:center; gap:8px;"><span style="font-size:1.1rem;">😅</span> <span style="color:#fff; font-weight:600;">Casi...</span> <span style="color:var(--muted);">— Menos del 25%</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         SECCIÓN 6 — REFERENCIA RÁPIDA
+    ══════════════════════════════════════════ -->
+    <section class="section" id="sec-ref">
+        <div class="section-header">
+            <div class="section-icon"><i class="fa-solid fa-table-list"></i></div>
+            <div class="section-title-wrap">
+                <h2>Referencia Rápida</h2>
+                <span>Resumen de funciones implementadas</span>
+            </div>
+        </div>
+
+        <div class="feature-card">
+            <table class="qref-table">
+                <thead>
+                    <tr>
+                        <th>Función</th>
+                        <th>Página</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Videos por selección</td>
+                        <td style="color:var(--muted); font-size:0.72rem;">main.html</td>
+                        <td><span class="tag" style="background:rgba(25,214,74,0.2); color:var(--green); border:1px solid rgba(25,214,74,0.3);">✓ LISTO</span></td>
+                    </tr>
+                    <tr>
+                        <td>5 filtros de imagen</td>
+                        <td style="color:var(--muted); font-size:0.72rem;">main.html</td>
+                        <td><span class="tag" style="background:rgba(25,214,74,0.2); color:var(--green); border:1px solid rgba(25,214,74,0.3);">✓ LISTO</span></td>
+                    </tr>
+                    <tr>
+                        <td>Subir video propio</td>
+                        <td style="color:var(--muted); font-size:0.72rem;">main.html</td>
+                        <td><span class="tag" style="background:rgba(25,214,74,0.2); color:var(--green); border:1px solid rgba(25,214,74,0.3);">✓ LISTO</span></td>
+                    </tr>
+                    <tr>
+                        <td>Galería de fotos + lightbox</td>
+                        <td style="color:var(--muted); font-size:0.72rem;">main.html</td>
+                        <td><span class="tag" style="background:rgba(25,214,74,0.2); color:var(--green); border:1px solid rgba(25,214,74,0.3);">✓ LISTO</span></td>
+                    </tr>
+                    <tr>
+                        <td>Escáner AR (MindAR)</td>
+                        <td style="color:var(--muted); font-size:0.72rem;">ModeloAR.html</td>
+                        <td><span class="tag" style="background:rgba(25,214,74,0.2); color:var(--green); border:1px solid rgba(25,214,74,0.3);">✓ LISTO</span></td>
+                    </tr>
+                    <tr>
+                        <td>Modelo 3D (idle + baile)</td>
+                        <td style="color:var(--muted); font-size:0.72rem;">ModeloAR.html</td>
+                        <td><span class="tag" style="background:rgba(25,214,74,0.2); color:var(--green); border:1px solid rgba(25,214,74,0.3);">✓ LISTO</span></td>
+                    </tr>
+                    <tr>
+                        <td>Textura por país (12)</td>
+                        <td style="color:var(--muted); font-size:0.72rem;">ModeloAR.html</td>
+                        <td><span class="tag" style="background:rgba(25,214,74,0.2); color:var(--green); border:1px solid rgba(25,214,74,0.3);">✓ LISTO</span></td>
+                    </tr>
+                    <tr>
+                        <td>Confetti + controles AR</td>
+                        <td style="color:var(--muted); font-size:0.72rem;">ModeloAR.html</td>
+                        <td><span class="tag" style="background:rgba(25,214,74,0.2); color:var(--green); border:1px solid rgba(25,214,74,0.3);">✓ LISTO</span></td>
+                    </tr>
+                    <tr>
+                        <td>Info drawer por país</td>
+                        <td style="color:var(--muted); font-size:0.72rem;">ModeloAR.html</td>
+                        <td><span class="tag" style="background:rgba(25,214,74,0.2); color:var(--green); border:1px solid rgba(25,214,74,0.3);">✓ LISTO</span></td>
+                    </tr>
+                    <tr>
+                        <td>Marcadores en tiempo real</td>
+                        <td style="color:var(--muted); font-size:0.72rem;">Estadisticas.html</td>
+                        <td><span class="tag" style="background:rgba(25,214,74,0.2); color:var(--green); border:1px solid rgba(25,214,74,0.3);">✓ LISTO</span></td>
+                    </tr>
+                    <tr>
+                        <td>Filtros de jornada</td>
+                        <td style="color:var(--muted); font-size:0.72rem;">Estadisticas.html</td>
+                        <td><span class="tag" style="background:rgba(25,214,74,0.2); color:var(--green); border:1px solid rgba(25,214,74,0.3);">✓ LISTO</span></td>
+                    </tr>
+                    <tr>
+                        <td>Quiz trivia (24 preguntas)</td>
+                        <td style="color:var(--muted); font-size:0.72rem;">Tareas.html</td>
+                        <td><span class="tag" style="background:rgba(25,214,74,0.2); color:var(--green); border:1px solid rgba(25,214,74,0.3);">✓ LISTO</span></td>
+                    </tr>
+                    <tr>
+                        <td>3 niveles de dificultad</td>
+                        <td style="color:var(--muted); font-size:0.72rem;">Tareas.html</td>
+                        <td><span class="tag" style="background:rgba(25,214,74,0.2); color:var(--green); border:1px solid rgba(25,214,74,0.3);">✓ LISTO</span></td>
+                    </tr>
+                    <tr>
+                        <td>Datos curiosos por pregunta</td>
+                        <td style="color:var(--muted); font-size:0.72rem;">Tareas.html</td>
+                        <td><span class="tag" style="background:rgba(25,214,74,0.2); color:var(--green); border:1px solid rgba(25,214,74,0.3);">✓ LISTO</span></td>
+                    </tr>
+                    <tr>
+                        <td>Manual de usuario</td>
+                        <td style="color:var(--muted); font-size:0.72rem;">Manual.html</td>
+                        <td><span class="tag" style="background:rgba(0,212,255,0.15); color:var(--cyan); border:1px solid var(--border);">NUEVO</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-card-header">
+                <div class="feat-icon red"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                <div class="feat-title">Requisitos técnicos</div>
+            </div>
+            <div class="steps-list">
+                <div class="step-row">
+                    <div class="step-dot"><i class="fa-solid fa-mobile-screen" style="font-size:0.5rem;"></i></div>
+                    <p class="step-text"><strong>Dispositivo:</strong> Smartphone o tablet con cámara trasera (para AR). En escritorio funciona todo excepto AR.</p>
+                </div>
+                <div class="step-row">
+                    <div class="step-dot"><i class="fa-brands fa-chrome" style="font-size:0.5rem;"></i></div>
+                    <p class="step-text"><strong>Navegador:</strong> Chrome 90+ o Safari 15+. Se requiere HTTPS para acceder a la cámara.</p>
+                </div>
+                <div class="step-row">
+                    <div class="step-dot"><i class="fa-solid fa-wifi" style="font-size:0.5rem;"></i></div>
+                    <p class="step-text"><strong>Conexión:</strong> Necesaria para cargar modelos 3D y librerías AR la primera vez. Después puede funcionar parcialmente sin red.</p>
+                </div>
+                <div class="step-row">
+                    <div class="step-dot"><i class="fa-solid fa-camera" style="font-size:0.5rem;"></i></div>
+                    <p class="step-text"><strong>Permisos:</strong> Acepta acceso a cámara cuando el navegador lo solicite para usar el escáner AR.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="tip-box">
+            <i class="fa-solid fa-code"></i>
+            <p>FutCam fue desarrollado como proyecto educativo por <strong>Eliud / Joshua</strong> para el Mundial 2026. Tecnologías: HTML5, CSS3, JavaScript, Three.js, MindAR.js.</p>
+        </div>
+    </section>
+
+    <footer class="main-footer">Eliud / Joshua</footer>
+</div>
+</body>
+</html>
